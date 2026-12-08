@@ -1,0 +1,74 @@
+
+catalogue:
+  product_id:
+    - product_id
+
+  parent_product_name:
+    - parent_product_name
+
+  child_product_name:
+    - child_product_name
+
+  item_code:
+    - item_code
+
+  sale_price:
+    - price
+
+  mrp:
+    - mrp_price
+
+  stock_quantity:
+    - stock
+
+  quantity:
+    - quantity
+
+  unit:
+    - unit
+
+  product_type:
+    - type
+
+  category:
+    - Category
+
+  sub_category:
+    - Sub-category
+
+  brand:
+    - Brand
+
+  status:
+    - Status
+
+farmer:
+  product_name:
+    - Product name
+
+  product_category:
+    - Product Category
+
+  ordered_quantity:
+    - Ordered Quantity
+
+  delivered_quantity:
+    - Delivered Qnty
+
+  unit:
+    - Unit
+
+  cost_price:
+    - Cost Price
+
+  pack_size:
+    - Pack Size
+
+  count_of_pack:
+    - Count of Pack
+
+  sale_price:
+    - Sale Price
+
+  mrp:
+    - MRP

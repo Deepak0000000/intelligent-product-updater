@@ -1,0 +1,17 @@
+
+# Application environment
+environment: development
+
+# Debug mode
+debug: false
+
+# Logging level
+log_level: INFO
+
+# Application paths
+paths:
+  catalogue: input/product_catalogue.xlsx
+  farmer: input/farmer_extract.xlsx
+  output: output
+  logs: logs
+  backups: backups
